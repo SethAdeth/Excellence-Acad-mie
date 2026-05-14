@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excellence Académie - École Privée Bilingue à Lomé</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar__content">
+            <div class="top-bar__left">
+                <span><i class="fas fa-phone"></i> +228 91 23 45 67</span>
+                <span><i class="fas fa-envelope"></i> info@excellence-academie.tg</span>
+            </div>
+            <div class="top-bar__right">
+                <a href="#" class="top-bar__link"><i class="fas fa-user-graduate"></i> Portail Parents</a>
+                <a href="admissions.html" class="top-bar__link"><i class="fas fa-edit"></i> Inscriptions</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                <i class="fas fa-graduation-cap"></i> Excellence <span>Académie</span>
+            </a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link active">Accueil</a></li>
+                    <li><a href="programmes.html" class="nav__link">Programmes</a></li>
+                    <li><a href="admissions.html" class="nav__link">Admissions</a></li>
+                    <li><a href="vie-scolaire.html" class="nav__link">Vie Scolaire</a></li>
+                    <li><a href="actualites.html" class="nav__link">Actualités</a></li>
+                    <li><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class="fas fa-times"></i></div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" style="background: linear-gradient(rgba(26,82,118,0.7), rgba(26,82,118,0.8)), url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1600&h=900&fit=crop') center/cover no-repeat;">
+        <div class="hero__content container">
+            <span class="hero__badge">Établissement d'excellence depuis 2008</span>
+            <h1 class="hero__title">Former les Leaders de Demain</h1>
+            <p class="hero__description">École privée bilingue offrant un enseignement de qualité de la Maternelle au Lycée dans un environnement moderne et stimulant à Lomé.</p>
+            <div class="hero__buttons">
+                <a href="admissions.html" class="btn btn--primary">Inscrire mon Enfant</a>
+                <a href="programmes.html" class="btn btn--outline">Nos Programmes</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats__grid">
+                <div class="stat__item">
+                    <i class="fas fa-user-graduate"></i>
+                    <span class="stat__number" data-target="850">0</span>
+                    <span class="stat__label">Élèves</span>
+                </div>
+                <div class="stat__item">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <span class="stat__number" data-target="65">0</span>
+                    <span class="stat__label">Enseignants qualifiés</span>
+                </div>
+                <div class="stat__item">
+                    <i class="fas fa-trophy"></i>
+                    <span class="stat__number" data-target="98">0</span>
+                    <span class="stat__label">% Réussite BAC</span>
+                </div>
+                <div class="stat__item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span class="stat__number" data-target="16">0</span>
+                    <span class="stat__label">Années d'expérience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programmes -->
+    <section class="programmes section">
+        <div class="container">
+            <span class="section__subtitle">Nos Programmes</span>
+            <h2 class="section__title">Un Parcours Complet d'Excellence</h2>
+            <div class="programmes__grid">
+                <div class="programme__card">
+                    <div class="programme__img">
+                        <img src="https://images.unsplash.com/photo-1587654780291-39c9404d7dd0?w=400&h=280&fit=crop" alt="Maternelle">
+                        <span class="programme__level">3-5 ans</span>
+                    </div>
+                    <div class="programme__content">
+                        <h3>Maternelle</h3>
+                        <p>Éveil, socialisation et premiers apprentissages dans un environnement ludique et sécurisé.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Initiation bilingue Français/Anglais</li>
+                            <li><i class="fas fa-check"></i> Activités créatives et motrices</li>
+                            <li><i class="fas fa-check"></i> Petits effectifs (20 élèves max)</li>
+                        </ul>
+                        <a href="programmes.html" class="btn btn--sm">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="programme__card">
+                    <div class="programme__img">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=280&fit=crop" alt="Primaire">
+                        <span class="programme__level">6-11 ans</span>
+                    </div>
+                    <div class="programme__content">
+                        <h3>Primaire</h3>
+                        <p>Fondamentaux solides avec un programme enrichi en sciences, langues et technologies.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Programme officiel + enrichissement</li>
+                            <li><i class="fas fa-check"></i> Anglais intensif dès le CP</li>
+                            <li><i class="fas fa-check"></i> Initiation informatique</li>
+                        </ul>
+                        <a href="programmes.html" class="btn btn--sm">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="programme__card">
+                    <div class="programme__img">
+                        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=400&h=280&fit=crop" alt="Collège">
+                        <span class="programme__level">12-15 ans</span>
+                    </div>
+                    <div class="programme__content">
+                        <h3>Collège</h3>
+                        <p>Approfondissement des connaissances et préparation au BEPC avec un suivi personnalisé.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Préparation intensive au BEPC</li>
+                            <li><i class="fas fa-check"></i> Laboratoires de sciences</li>
+                            <li><i class="fas fa-check"></i> Clubs et activités parascolaires</li>
+                        </ul>
+                        <a href="programmes.html" class="btn btn--sm">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="programme__card">
+                    <div class="programme__img">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400&h=280&fit=crop" alt="Lycée">
+                        <span class="programme__level">16-18 ans</span>
+                    </div>
+                    <div class="programme__content">
+                        <h3>Lycée</h3>
+                        <p>Excellence académique et orientation vers les études supérieures. Séries C, D et G.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> 98% de réussite au BAC</li>
+                            <li><i class="fas fa-check"></i> Orientation universitaire</li>
+                            <li><i class="fas fa-check"></i> Partenariats internationaux</li>
+                        </ul>
+                        <a href="programmes.html" class="btn btn--sm">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pourquoi nous choisir -->
+    <section class="why-us section section--light">
+        <div class="container">
+            <span class="section__subtitle">Pourquoi Nous Choisir</span>
+            <h2 class="section__title">L'Excellence au Service de Vos Enfants</h2>
+            <div class="why-us__grid">
+                <div class="why-us__card">
+                    <div class="why-us__icon"><i class="fas fa-globe"></i></div>
+                    <h3>Éducation Bilingue</h3>
+                    <p>Enseignement en Français et Anglais dès la maternelle pour préparer nos élèves au monde.</p>
+                </div>
+                <div class="why-us__card">
+                    <div class="why-us__icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Technologie Intégrée</h3>
+                    <p>Salles informatiques modernes, tableaux interactifs et initiation à la programmation.</p>
+                </div>
+                <div class="why-us__card">
+                    <div class="why-us__icon"><i class="fas fa-hands-holding-child"></i></div>
+                    <h3>Suivi Personnalisé</h3>
+                    <p>Effectifs réduits et accompagnement individuel pour la réussite de chaque élève.</p>
+                </div>
+                <div class="why-us__card">
+                    <div class="why-us__icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Environnement Sécurisé</h3>
+                    <p>Campus clôturé, surveillance 24h/24 et transport scolaire sécurisé.</p>
+                </div>
+                <div class="why-us__card">
+                    <div class="why-us__icon"><i class="fas fa-pray"></i></div>
+                    <h3>Valeurs Morales</h3>
+                    <p>Éducation aux valeurs : respect, discipline, intégrité et esprit de communauté.</p>
+                </div>
+                <div class="why-us__card">
+                    <div class="why-us__icon"><i class="fas fa-futbol"></i></div>
+                    <h3>Sport & Culture</h3>
+                    <p>Football, basketball, athlétisme, musique, danse et théâtre pour un développement complet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages Parents -->
+    <section class="testimonials section">
+        <div class="container">
+            <span class="section__subtitle">Témoignages</span>
+            <h2 class="section__title">Ce que disent les Parents</h2>
+            <div class="testimonials__slider">
+                <div class="testimonial__card active">
+                    <div class="testimonial__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial__text">"Mes deux enfants sont à Excellence Académie depuis 4 ans. Les résultats parlent d'eux-mêmes : mon aîné a eu le BEPC avec mention Très Bien. Le suivi est exemplaire."</p>
+                    <div class="testimonial__author">
+                        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=60&h=60&fit=crop&crop=face" alt="Parent" class="testimonial__avatar">
+                        <div>
+                            <h4>Mme Akouavi Lawson</h4>
+                            <span>Mère de 2 élèves</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial__card">
+                    <div class="testimonial__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial__text">"L'enseignement bilingue a permis à ma fille de maîtriser l'anglais couramment. Elle a obtenu une bourse pour étudier au Ghana. Merci Excellence Académie !"</p>
+                    <div class="testimonial__author">
+                        <img src="https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?w=60&h=60&fit=crop&crop=face" alt="Parent" class="testimonial__avatar">
+                        <div>
+                            <h4>M. Koffi Agbéko</h4>
+                            <span>Père d'élève - Terminale</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial__card">
+                    <div class="testimonial__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial__text">"Le cadre est magnifique, les enseignants sont compétents et dévoués. Mon fils adore aller à l'école ! Les activités parascolaires sont un vrai plus."</p>
+                    <div class="testimonial__author">
+                        <img src="https://images.unsplash.com/photo-1589156229687-496a31ad1d1f?w=60&h=60&fit=crop&crop=face" alt="Parent" class="testimonial__avatar">
+                        <div>
+                            <h4>Mme Essi Hodé</h4>
+                            <span>Mère d'élève - CE2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonials__dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Admissions -->
+    <section class="cta" style="background: linear-gradient(rgba(26,82,118,0.85), rgba(26,82,118,0.9)), url('https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600&h=500&fit=crop') center/cover no-repeat fixed;">
+        <div class="container cta__content">
+            <h2>Inscriptions Ouvertes 2024-2025</h2>
+            <p>Offrez à votre enfant une éducation d'excellence. Places limitées, inscrivez-vous dès maintenant.</p>
+            <div class="cta__buttons">
+                <a href="admissions.html" class="btn btn--secondary">S'inscrire Maintenant</a>
+                <a href="contact.html" class="btn btn--outline">Nous Contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <h3><i class="fas fa-graduation-cap"></i> Excellence Académie</h3>
+                    <p>École privée bilingue d'excellence à Lomé. De la Maternelle au Baccalauréat.</p>
+                    <div class="footer__social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programmes.html">Programmes</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="vie-scolaire.html">Vie Scolaire</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Programmes</h4>
+                    <ul>
+                        <li><a href="#">Maternelle</a></li>
+                        <li><a href="#">Primaire</a></li>
+                        <li><a href="#">Collège</a></li>
+                        <li><a href="#">Lycée</a></li>
+                    </ul>
+                </div>
+                <div class="footer__contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Route de Kpalimé, Tokoin, Lomé</p>
+                    <p><i class="fas fa-phone"></i> +228 91 23 45 67</p>
+                    <p><i class="fas fa-envelope"></i> info@excellence-academie.tg</p>
+                    <p><i class="fas fa-clock"></i> Lun-Ven: 7h-17h</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Excellence Académie. Tous droits réservés.</p>
+                <p>Site créé par <strong>NextVision Agency</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/22891234567" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <button class="back-to-top" id="back-to-top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vie Scolaire - Excellence Académie</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="top-bar"><div class="container top-bar__content"><div class="top-bar__left"><span><i class="fas fa-phone"></i> +228 91 23 45 67</span></div><div class="top-bar__right"><a href="#" class="top-bar__link"><i class="fas fa-user-graduate"></i> Portail Parents</a></div></div></div>
+
+    <header class="header scrolled" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo"><i class="fas fa-graduation-cap"></i> Excellence <span>Académie</span></a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Accueil</a></li>
+                    <li><a href="programmes.html" class="nav__link">Programmes</a></li>
+                    <li><a href="admissions.html" class="nav__link">Admissions</a></li>
+                    <li><a href="vie-scolaire.html" class="nav__link active">Vie Scolaire</a></li>
+                    <li><a href="actualites.html" class="nav__link">Actualités</a></li>
+                    <li><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class="fas fa-times"></i></div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <section class="page-banner" style="background: linear-gradient(rgba(26,82,118,0.7), rgba(26,82,118,0.8)), url('https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=1600&h=500&fit=crop') center/cover no-repeat;">
+        <div class="page-banner__content">
+            <h1>Vie Scolaire</h1>
+            <p>Un environnement stimulant pour grandir et apprendre</p>
+        </div>
+    </section>
+
+    <!-- Infrastructures -->
+    <section class="section">
+        <div class="container">
+            <span class="section__subtitle">Nos Infrastructures</span>
+            <h2 class="section__title">Un Campus Moderne et Équipé</h2>
+            <div class="facilities__grid">
+                <div class="facility__card">
+                    <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=400&h=250&fit=crop" alt="Salle de classe">
+                    <div class="facility__content">
+                        <h3><i class="fas fa-chalkboard"></i> Salles de Classe Modernes</h3>
+                        <p>30 salles climatisées équipées de tableaux interactifs et de mobilier ergonomique</p>
+                    </div>
+                </div>
+                <div class="facility__card">
+                    <img src="https://images.unsplash.com/photo-1568667256549-094345857637?w=400&h=250&fit=crop" alt="Bibliothèque">
+                    <div class="facility__content">
+                        <h3><i class="fas fa-book"></i> Bibliothèque</h3>
+                        <p>Plus de 5000 ouvrages, espace de lecture calme et coin numérique</p>
+                    </div>
+                </div>
+                <div class="facility__card">
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&h=250&fit=crop" alt="Labo informatique">
+                    <div class="facility__content">
+                        <h3><i class="fas fa-laptop-code"></i> Salle Informatique</h3>
+                        <p>40 postes équipés avec connexion internet haut débit</p>
+                    </div>
+                </div>
+                <div class="facility__card">
+                    <img src="https://images.unsplash.com/photo-1461896836934-bd45f5db65c1?w=400&h=250&fit=crop" alt="Terrain de sport">
+                    <div class="facility__content">
+                        <h3><i class="fas fa-futbol"></i> Terrain de Sport</h3>
+                        <p>Terrain de football, basketball et aires de jeux sécurisées</p>
+                    </div>
+                </div>
+                <div class="facility__card">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=400&h=250&fit=crop" alt="Laboratoire">
+                    <div class="facility__content">
+                        <h3><i class="fas fa-flask"></i> Laboratoires Sciences</h3>
+                        <p>Labo Physique-Chimie et SVT entièrement équipés pour les TP</p>
+                    </div>
+                </div>
+                <div class="facility__card">
+                    <img src="https://images.unsplash.com/photo-1567521464027-f127ff144326?w=400&h=250&fit=crop" alt="Cantine">
+                    <div class="facility__content">
+                        <h3><i class="fas fa-utensils"></i> Cantine</h3>
+                        <p>Repas équilibrés préparés quotidiennement avec des produits frais locaux</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clubs & Activités -->
+    <section class="section section--light">
+        <div class="container">
+            <span class="section__subtitle">Épanouissement</span>
+            <h2 class="section__title">Clubs & Activités Parascolaires</h2>
+            <div class="clubs__grid">
+                <div class="club__card">
+                    <div class="club__icon"><i class="fas fa-robot"></i></div>
+                    <h3>Club Robotique</h3>
+                    <p>Initiation à la robotique et à la programmation avec des kits éducatifs</p>
+                </div>
+                <div class="club__card">
+                    <div class="club__icon"><i class="fas fa-palette"></i></div>
+                    <h3>Club Arts</h3>
+                    <p>Peinture, dessin, sculpture et arts plastiques</p>
+                </div>
+                <div class="club__card">
+                    <div class="club__icon"><i class="fas fa-music"></i></div>
+                    <h3>Chorale & Musique</h3>
+                    <p>Chant choral, percussion traditionnelle et instruments modernes</p>
+                </div>
+                <div class="club__card">
+                    <div class="club__icon"><i class="fas fa-theater-masks"></i></div>
+                    <h3>Club Théâtre</h3>
+                    <p>Expression orale, improvisation et spectacles de fin d'année</p>
+                </div>
+                <div class="club__card">
+                    <div class="club__icon"><i class="fas fa-microscope"></i></div>
+                    <h3>Club Sciences</h3>
+                    <p>Expériences, projets scientifiques et participation aux olympiades</p>
+                </div>
+                <div class="club__card">
+                    <div class="club__icon"><i class="fas fa-globe-africa"></i></div>
+                    <h3>Club Environnement</h3>
+                    <p>Sensibilisation écologique, jardin scolaire et recyclage</p>
+                </div>
+                <div class="club__card">
+                    <div class="club__icon"><i class="fas fa-futbol"></i></div>
+                    <h3>Sports</h3>
+                    <p>Football, basketball, athlétisme, handball et tennis de table</p>
+                </div>
+                <div class="club__card">
+                    <div class="club__icon"><i class="fas fa-comments"></i></div>
+                    <h3>Club Débat</h3>
+                    <p>Art oratoire, débats en français et anglais, Model UN</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Vie Scolaire -->
+    <section class="section">
+        <div class="container">
+            <span class="section__subtitle">En Images</span>
+            <h2 class="section__title">Moments de Vie à l'École</h2>
+            <div class="gallery__grid">
+                <div class="gallery__item">
+                    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=400&h=300&fit=crop" alt="Élèves en classe">
+                    <div class="gallery__overlay"><h3>En Classe</h3></div>
+                </div>
+                <div class="gallery__item">
+                    <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=400&h=300&fit=crop" alt="Sport">
+                    <div class="gallery__overlay"><h3>Sport</h3></div>
+                </div>
+                <div class="gallery__item">
+                    <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=400&h=300&fit=crop" alt="Laboratoire">
+                    <div class="gallery__overlay"><h3>Laboratoire</h3></div>
+                </div>
+                <div class="gallery__item">
+                    <img src="https://images.unsplash.com/photo-1511949860663-92c5c57d48a7?w=400&h=300&fit=crop" alt="Cérémonie">
+                    <div class="gallery__overlay"><h3>Cérémonie</h3></div>
+                </div>
+                <div class="gallery__item">
+                    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=400&h=300&fit=crop" alt="Bibliothèque">
+                    <div class="gallery__overlay"><h3>Bibliothèque</h3></div>
+                </div>
+                <div class="gallery__item">
+                    <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=400&h=300&fit=crop" alt="Récréation">
+                    <div class="gallery__overlay"><h3>Récréation</h3></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand"><h3><i class="fas fa-graduation-cap"></i> Excellence Académie</h3><p>École privée bilingue d'excellence à Lomé.</p></div>
+                <div class="footer__links"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="programmes.html">Programmes</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+                <div class="footer__links"><h4>Programmes</h4><ul><li><a href="#">Maternelle</a></li><li><a href="#">Primaire</a></li><li><a href="#">Collège</a></li><li><a href="#">Lycée</a></li></ul></div>
+                <div class="footer__contact"><h4>Contact</h4><p><i class="fas fa-map-marker-alt"></i> Route de Kpalimé, Tokoin, Lomé</p><p><i class="fas fa-phone"></i> +228 91 23 45 67</p><p><i class="fas fa-envelope"></i> info@excellence-academie.tg</p></div>
+            </div>
+            <div class="footer__bottom"><p>&copy; 2024 Excellence Académie.</p><p>Site créé par <strong>NextVision Agency</strong></p></div>
+        </div>
+    </footer>
+    <a href="https://wa.me/22891234567" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <button class="back-to-top" id="back-to-top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/main.js"></script>
+</body>
+</html>

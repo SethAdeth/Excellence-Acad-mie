@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Excellence Académie</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="top-bar"><div class="container top-bar__content"><div class="top-bar__left"><span><i class="fas fa-phone"></i> +228 91 23 45 67</span></div><div class="top-bar__right"><a href="#" class="top-bar__link"><i class="fas fa-user-graduate"></i> Portail Parents</a></div></div></div>
+
+    <header class="header scrolled" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo"><i class="fas fa-graduation-cap"></i> Excellence <span>Académie</span></a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Accueil</a></li>
+                    <li><a href="programmes.html" class="nav__link">Programmes</a></li>
+                    <li><a href="admissions.html" class="nav__link">Admissions</a></li>
+                    <li><a href="vie-scolaire.html" class="nav__link">Vie Scolaire</a></li>
+                    <li><a href="actualites.html" class="nav__link">Actualités</a></li>
+                    <li><a href="contact.html" class="nav__link active">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class="fas fa-times"></i></div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <section class="page-banner" style="background: linear-gradient(rgba(26,82,118,0.7), rgba(26,82,118,0.8)), url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1600&h=500&fit=crop') center/cover no-repeat;">
+        <div class="page-banner__content">
+            <h1>Contactez-Nous</h1>
+            <p>Nous sommes là pour répondre à vos questions</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <h2>Nos Coordonnées</h2>
+                    <div class="contact__cards">
+                        <div class="contact__card">
+                            <div class="contact__card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <h3>Adresse</h3>
+                            <p>Route de Kpalimé</p>
+                            <p>Quartier Tokoin, Lomé, Togo</p>
+                        </div>
+                        <div class="contact__card">
+                            <div class="contact__card-icon"><i class="fas fa-phone-alt"></i></div>
+                            <h3>Téléphone</h3>
+                            <p>+228 91 23 45 67</p>
+                            <p>+228 22 26 78 90</p>
+                        </div>
+                        <div class="contact__card">
+                            <div class="contact__card-icon"><i class="fas fa-envelope"></i></div>
+                            <h3>Email</h3>
+                            <p>info@excellence-academie.tg</p>
+                            <p>admissions@excellence-academie.tg</p>
+                        </div>
+                        <div class="contact__card">
+                            <div class="contact__card-icon"><i class="fas fa-clock"></i></div>
+                            <h3>Secrétariat</h3>
+                            <p>Lundi - Vendredi : 7h - 17h</p>
+                            <p>Samedi : 8h - 12h</p>
+                        </div>
+                    </div>
+                    <div class="contact__map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.8!2d1.19!3d6.17!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTAnMTIuMCJOIDHCsDExJzI0LjAiRQ!5e0!3m2!1sfr!2stg!4v1" width="100%" height="300" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div class="contact__form-wrapper">
+                    <h2>Envoyez-nous un Message</h2>
+                    <form class="contact__form" id="contact-form">
+                        <div class="form__group"><input type="text" placeholder="Votre nom complet" required><label>Nom</label></div>
+                        <div class="form__group"><input type="email" placeholder="Votre email" required><label>Email</label></div>
+                        <div class="form__group"><input type="tel" placeholder="Votre téléphone" required><label>Téléphone</label></div>
+                        <div class="form__group">
+                            <select required>
+                                <option value="">Objet du message</option>
+                                <option>Demande d'information</option>
+                                <option>Inscription</option>
+                                <option>Rendez-vous avec la direction</option>
+                                <option>Réclamation</option>
+                                <option>Partenariat</option>
+                                <option>Autre</option>
+                            </select>
+                            <label>Objet</label>
+                        </div>
+                        <div class="form__group"><textarea placeholder="Votre message..." rows="5" required></textarea><label>Message</label></div>
+                        <button type="submit" class="btn btn--primary btn--full"><i class="fas fa-paper-plane"></i> Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand"><h3><i class="fas fa-graduation-cap"></i> Excellence Académie</h3><p>École privée bilingue d'excellence à Lomé.</p><div class="footer__social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-whatsapp"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div>
+                <div class="footer__links"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="programmes.html">Programmes</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+                <div class="footer__links"><h4>Programmes</h4><ul><li><a href="#">Maternelle</a></li><li><a href="#">Primaire</a></li><li><a href="#">Collège</a></li><li><a href="#">Lycée</a></li></ul></div>
+                <div class="footer__contact"><h4>Contact</h4><p><i class="fas fa-map-marker-alt"></i> Route de Kpalimé, Tokoin, Lomé</p><p><i class="fas fa-phone"></i> +228 91 23 45 67</p><p><i class="fas fa-envelope"></i> info@excellence-academie.tg</p></div>
+            </div>
+            <div class="footer__bottom"><p>&copy; 2024 Excellence Académie. Tous droits réservés.</p><p>Site créé par <strong>NextVision Agency</strong></p></div>
+        </div>
+    </footer>
+    <a href="https://wa.me/22891234567" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <button class="back-to-top" id="back-to-top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/main.js"></script>
+</body>
+</html>
